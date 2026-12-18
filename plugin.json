@@ -1,0 +1,17 @@
+{
+  "name": "gro-influencer-creator-sponsorship-roi",
+  "displayName": "Vetting Creators, Structuring Briefs, and Tracking Sponsorship ROI (Thẩm định Creator, lập Brief hiệu suất và đo lường ROI tài trợ)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-influencer-creator-sponsorship-roi",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Vetting Creators, Structuring Briefs, and Tracking Sponsorship ROI | Thẩm định Creator, lập Brief hiệu suất và đo lường ROI tài trợ - Sàng lọc influencer dựa trên tương tác thực",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-influencer-creator-sponsorship-roi (Thẩm định Creator, lập Brief hiệu suất và đo lường ROI tài trợ) to my current task",
+    "Validate inputs and checklist for gro-influencer-creator-sponsorship-roi"
+  ]
+}
